@@ -1,4 +1,4 @@
-# HR Policy Assistant (RAG from scratch)
+# PolicyPilot: HR Policy Assistant (RAG from scratch)
 
 A retrieval-augmented question answering system over a company's HR policy documents.
 Built step by step with LangChain, OpenAI embeddings and ChromaDB to understand how each RAG component works and where answers go wrong.
@@ -66,13 +66,13 @@ A step-by-step walkthrough with intermediate outputs is in `notebooks/RAG_Lab_HR
 
 ## Questions used for manual testing
 
-| Question | Expected behaviour |
-|---|---|
-| Do unused sick leaves carry forward? | Yes, up to 6 days. The circular overrides the old policy |
-| How many days of paternity leave do I get? | 15 working days (circular), not 10 |
-| What is the daily meal allowance for Mumbai? | Rs 1,500 (circular), not Rs 1,200 |
-| How many days a week do I need to be in the office? | Depends on location: Bengaluru 2 days, Pune 3 days |
-| What is the stock option vesting schedule? | "I don't have that information in the HR documents." |
+| Question                                            | Expected behaviour                                       |
+| --------------------------------------------------- | -------------------------------------------------------- |
+| Do unused sick leaves carry forward?                | Yes, up to 6 days. The circular overrides the old policy |
+| How many days of paternity leave do I get?          | 15 working days (circular), not 10                       |
+| What is the daily meal allowance for Mumbai?        | Rs 1,500 (circular), not Rs 1,200                        |
+| How many days a week do I need to be in the office? | Depends on location: Bengaluru 2 days, Pune 3 days       |
+| What is the stock option vesting schedule?          | "I don't have that information in the HR documents."     |
 
 ## Tests
 
