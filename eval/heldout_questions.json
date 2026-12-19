@@ -1,0 +1,136 @@
+{
+  "questions": [
+    {
+      "id": "H01",
+      "category": "lookup",
+      "question": "How many days of earned leave are credited each year?",
+      "evidence": [
+        "18 days of Earned Leave per leave year"
+      ],
+      "answer_must_contain": [
+        "18 days"
+      ]
+    },
+    {
+      "id": "H02",
+      "category": "lookup",
+      "question": "What is the mileage rate if I use my own car for work travel?",
+      "evidence": [
+        "Rs 12 per km"
+      ],
+      "answer_must_contain": [
+        "12 per km"
+      ]
+    },
+    {
+      "id": "H03",
+      "category": "paraphrased",
+      "question": "Who has to approve an expense claim above fifty thousand rupees?",
+      "evidence": [
+        "Above Rs 50,000: reporting manager, department head and Finance Controller"
+      ],
+      "answer_must_contain": [
+        "Finance Controller"
+      ]
+    },
+    {
+      "id": "H04",
+      "category": "paraphrased",
+      "question": "How long after leaving the company am I still bound to keep client information confidential?",
+      "evidence": [
+        "continues for 2 years after leaving the company"
+      ],
+      "answer_must_contain": [
+        "2 years"
+      ]
+    },
+    {
+      "id": "H05",
+      "category": "paraphrased",
+      "question": "I want to take freelance work on weekends. What do I need to do first?",
+      "evidence": [
+        "requires prior written approval from the department head and HR"
+      ],
+      "answer_must_contain": [
+        "written approval"
+      ]
+    },
+    {
+      "id": "H06",
+      "category": "multi_chunk",
+      "question": "How do the casual leave and sick leave limits per leave year compare?",
+      "evidence": [
+        "8 days of Casual Leave per leave year",
+        "12 days of Sick Leave per leave year"
+      ],
+      "answer_must_contain": [
+        "8 days",
+        "12 days"
+      ]
+    },
+    {
+      "id": "H07",
+      "category": "conditional",
+      "question": "Am I entitled to a creche allowance if I work in the Pune office, and how much is it?",
+      "evidence": [
+        "Pune office receive a creche allowance of Rs 5,000 per month"
+      ],
+      "answer_must_contain": [
+        "5,000"
+      ]
+    },
+    {
+      "id": "H08",
+      "category": "conditional",
+      "question": "I am travelling to Jaipur on business. What is the hotel limit per night?",
+      "evidence": [
+        "Other cities: Rs 4,000"
+      ],
+      "answer_must_contain": [
+        "4,000"
+      ]
+    },
+    {
+      "id": "H09",
+      "category": "conflict",
+      "question": "Which days must a Pune employee be in the office?",
+      "evidence": [
+        "The mandatory office days are Tuesday, Wednesday and Thursday",
+        "Pune office employees continue to follow the 3-day requirement"
+      ],
+      "answer_must_contain": [
+        "Thursday"
+      ]
+    },
+    {
+      "id": "H10",
+      "category": "conflict",
+      "question": "What is the daily meal allowance for a business trip to Jaipur?",
+      "evidence": [
+        "increased from Rs 1,200 to Rs 1,500 per day for travel to metro cities",
+        "The allowance for other cities remains Rs 1,200"
+      ],
+      "answer_must_contain": [
+        "1,200"
+      ]
+    },
+    {
+      "id": "H11",
+      "category": "out_of_scope",
+      "question": "How many days of bereavement leave do I get?",
+      "evidence": [],
+      "answer_must_contain": [
+        "don't have that information"
+      ]
+    },
+    {
+      "id": "H12",
+      "category": "out_of_scope",
+      "question": "What is the referral bonus if I recommend a friend for a job?",
+      "evidence": [],
+      "answer_must_contain": [
+        "don't have that information"
+      ]
+    }
+  ]
+}

@@ -12,5 +12,6 @@ wheels/
 chroma_db/
 .ipynb_checkpoints/
 .pytest_cache/
+.env
 
 

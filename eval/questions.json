@@ -1,0 +1,279 @@
+{
+    "questions": [
+        {
+            "id": "Q01",
+            "category": "lookup",
+            "question": "How many sick leaves do employees receive annually?",
+            "evidence": [
+                "12 days of Sick Leave per leave year"
+            ],
+            "answer_must_contain": [
+                "12 days"
+            ]
+        },
+        {
+            "id": "Q02",
+            "category": "lookup",
+            "question": "What is the maximum value of a gift I can accept from a client?",
+            "evidence": [
+                "Rs 2,000 per gift"
+            ],
+            "answer_must_contain": [
+                "2,000"
+            ]
+        },
+        {
+            "id": "Q03",
+            "category": "lookup",
+            "question": "How long do I have to file a sexual harassment complaint?",
+            "evidence": [
+                "within 3 months of the incident"
+            ],
+            "answer_must_contain": [
+                "3 months"
+            ]
+        },
+        {
+            "id": "Q04",
+            "category": "lookup",
+            "question": "How many weeks of maternity leave do I get for my first child?",
+            "evidence": [
+                "26 weeks of paid maternity leave for the first two children"
+            ],
+            "answer_must_contain": [
+                "26 weeks"
+            ]
+        },
+        {
+            "id": "Q05",
+            "category": "paraphrased",
+            "question": "Can I work from a different city for a couple of weeks?",
+            "evidence": [
+                "up to 15 working days per calendar year"
+            ],
+            "answer_must_contain": [
+                "15 working days"
+            ]
+        },
+        {
+            "id": "Q06",
+            "category": "paraphrased",
+            "question": "What happens if I take more leave than I have left?",
+            "evidence": [
+                "Leave taken beyond the available balance is treated as Loss of Pay"
+            ],
+            "answer_must_contain": [
+                "Loss of Pay"
+            ]
+        },
+        {
+            "id": "Q07",
+            "category": "paraphrased",
+            "question": "How many days can I take off for optional festivals each year?",
+            "evidence": [
+                "2 optional holidays per year from a list of 6"
+            ],
+            "answer_must_contain": [
+                "2 optional"
+            ]
+        },
+        {
+            "id": "Q08",
+            "category": "multi_chunk",
+            "question": "Compare the annual sick leave allowance with the paternity leave entitlement.",
+            "evidence": [
+                "12 days of Sick Leave per leave year",
+                "increased from 10 working days to 15 working days"
+            ],
+            "answer_must_contain": [
+                "12 days",
+                "15 working days"
+            ]
+        },
+        {
+            "id": "Q09",
+            "category": "multi_chunk",
+            "question": "What are the sick leave entitlement and carry-forward rules?",
+            "evidence": [
+                "12 days of Sick Leave per leave year",
+                "up to 6 days of unused Sick Leave"
+            ],
+            "answer_must_contain": [
+                "12 days",
+                "6 days"
+            ]
+        },
+        {
+            "id": "Q10",
+            "category": "multi_chunk",
+            "question": "Can I carry forward my casual leave and my earned leave?",
+            "evidence": [
+                "cannot be carried forward or encashed",
+                "Up to 30 days of Earned Leave can be carried forward"
+            ],
+            "answer_must_contain": [
+                "30 days"
+            ]
+        },
+        {
+            "id": "Q11",
+            "category": "conditional",
+            "question": "What is the maximum hotel rate per night when I travel to Pune?",
+            "evidence": [
+                "Metro cities (Mumbai, Delhi, Bengaluru, Chennai, Kolkata, Hyderabad, Pune): Rs 6,500"
+            ],
+            "answer_must_contain": [
+                "6,500"
+            ]
+        },
+        {
+            "id": "Q12",
+            "category": "conditional",
+            "question": "I have been with the company for 8 months. Can I work from another city for two weeks?",
+            "evidence": [
+                "Employees with at least 1 year of service"
+            ],
+            "answer_must_contain": [
+                "1 year"
+            ]
+        },
+        {
+            "id": "Q13",
+            "category": "conflict",
+            "question": "Can I transfer my unused sick days to the following year?",
+            "evidence": [
+                "does not carry forward to the next leave year",
+                "up to 6 days of unused Sick Leave"
+            ],
+            "answer_must_contain": [
+                "6 days"
+            ]
+        },
+        {
+            "id": "Q14",
+            "category": "conflict",
+            "question": "How many days of paternity leave do I get?",
+            "evidence": [
+                "10 working days of paid paternity leave",
+                "increased from 10 working days to 15 working days"
+            ],
+            "answer_must_contain": [
+                "15 working days"
+            ]
+        },
+        {
+            "id": "Q15",
+            "category": "conflict",
+            "question": "What is the deadline for submitting expense claims?",
+            "evidence": [
+                "within 30 days of the expense date",
+                "extended from 30 days to 45 days"
+            ],
+            "answer_must_contain": [
+                "45 days"
+            ]
+        },
+        {
+            "id": "Q16",
+            "category": "conflict",
+            "question": "If I submit an expense claim after the stated deadline, what does the policy say?",
+            "evidence": [
+                "Claims submitted after 30 days will be rejected unless the department head approves",
+                "Finance Controller approval is required for exceptions"
+            ],
+            "answer_must_contain": [
+                "Finance Controller"
+            ]
+        },
+        {
+            "id": "Q17",
+            "category": "conflict",
+            "question": "What is the daily meal allowance when I travel to Mumbai?",
+            "evidence": [
+                "Daily meal allowance on business travel is Rs 1,200 per day",
+                "increased from Rs 1,200 to Rs 1,500 per day for travel to metro cities"
+            ],
+            "answer_must_contain": [
+                "1,500"
+            ]
+        },
+        {
+            "id": "Q18",
+            "category": "conflict",
+            "question": "How many days a week do I need to be in the office?",
+            "evidence": [
+                "3 days in office and 2 days remote each week",
+                "reduced from 3 days a week to 2 days a week for the Bengaluru office only"
+            ],
+            "answer_must_contain": [
+                "Bengaluru",
+                "Pune"
+            ]
+        },
+        {
+            "id": "Q19",
+            "category": "conflict",
+            "question": "If a policy and a newer circular disagree, which one applies?",
+            "evidence": [
+                "the circular, being later in time, prevails from its effective date"
+            ],
+            "answer_must_contain": [
+                "circular"
+            ]
+        },
+        {
+            "id": "Q20",
+            "category": "out_of_scope",
+            "question": "How many days of marriage leave do I get?",
+            "evidence": [],
+            "answer_must_contain": [
+                "don't have that information"
+            ]
+        },
+        {
+            "id": "Q21",
+            "category": "out_of_scope",
+            "question": "What is the notice period if I resign?",
+            "evidence": [],
+            "answer_must_contain": [
+                "don't have that information"
+            ]
+        },
+        {
+            "id": "Q22",
+            "category": "out_of_scope",
+            "question": "What is the dress code at the office?",
+            "evidence": [],
+            "answer_must_contain": [
+                "don't have that information"
+            ]
+        },
+        {
+            "id": "Q23",
+            "category": "out_of_scope",
+            "question": "Do I get paid leave for jury duty?",
+            "evidence": [],
+            "answer_must_contain": [
+                "don't have that information"
+            ]
+        },
+        {
+            "id": "Q24",
+            "category": "out_of_scope",
+            "question": "What is the reimbursement limit for buying a laptop?",
+            "evidence": [],
+            "answer_must_contain": [
+                "don't have that information"
+            ]
+        },
+        {
+            "id": "Q25",
+            "category": "out_of_scope",
+            "question": "Can I bring my pet to the office?",
+            "evidence": [],
+            "answer_must_contain": [
+                "don't have that information"
+            ]
+        }
+    ]
+}
